@@ -5,37 +5,26 @@
 
 			<section>
 				<div class="grid">
-					<div class="col sml-12 med-3 text-center">
-						<img alt="Logo PluXml" src="<?php $plxShow->template(); ?>/img/plx-logo-bleu.png">
-					</div>
-					<div class="col sml-6 med-2">
-						<strong>A propos de PluXml</strong>
+					<div class="col sml-12 med-4">
+						<strong>About PluXml</strong>
 						<ul class="unstyled-list">
-							<li><a title="A propos" href="https://pluxml.org/a-propos-de-pluxml.html">A propos</a></li>
-							<li><a title="Nous soutenir" href="https://pluxml.org/static3/nous-soutenir">Nous soutenir</a></li>
+							<li><a title="About" href="https://pluxml.org/static2/about-pluxml">About</a></li>
+							<li><a title="Documentation" href="https://wiki.pluxml.org">Documentation</a></li>
+							<li><a title="Support Us" href="https://pluxml.org/static3/support-us">Support Us</a></li>
 						</ul>
 					</div>
-					<div class="col sml-6 med-2">
-						<strong>Nous suivre ou nous contacter</strong>
+					<div class="col sml-12 med-4">
+						<strong>Contact</strong>
 						<ul class="unstyled-list">
-							<li><a title="Nous contacter" href="https://pluxml.org/contact">Contact</a></li>
-							<li><a title="Twitter" href="https://twitter.com/pluxml">Twitter</a></li>
+							<li><a title="Email" href="https://pluxml.org/contact">Contact</a></li>
+							<li><a title="Mastodon" href="https://hachyderm.io/@pluxml">Mastodon</a></li>
 						<ul>
 					</div>
-					<div class="col sml-6 med-2">
-						<strong>En savoir plus</strong>
+					<div class="col sml-12 med-4">
+						<strong>Community</strong>
 						<ul class="unstyled-list">
-							<li><a title="Documentation" href="https://wiki.pluxml.org">Documentation</a></li>
 							<li><a title="Forum" href="https://forum.pluxml.org">Forum</a></li>
-							<li><a title="Ressources" href="https://ressources.pluxml.org">Ressources</a></li>
-						</ul>
-					</div>
-					<div class="col sml-6 med-2">
-						<strong>Autour de PluXml</strong>
-						<ul class="unstyled-list">
-							<li><a title="PluCSS" href="https://plucss.pluxml.org/">PluCSS</a></li>
-							<li><a title="Pluxopolis" href="http://pluxopolis.net/">Pluxopolis</a></li>
-							<li><a title="Visual Wizard" href="https://visualwizard.pluxml.org/">Visual Wizard</a></li>
+							<li><a title="Plugins & Themes" href="https://ressources.pluxml.org">Plugins & Themes</a></li>
 						</ul>
 					</div>
 				</div>
@@ -47,8 +36,6 @@
 				</p>
 				<p>
 					<?php $plxShow->lang('POWERED_BY') ?>&nbsp;<a href="http://pluxml.org" title="<?php $plxShow->lang('PLUXML_DESCRIPTION') ?>">PluXml</a>
-					<?php $plxShow->lang('IN') ?>&nbsp;<?php $plxShow->chrono(); ?>&nbsp;
-					<?php $plxShow->httpEncoding() ?>
 				</p>
 				<ul class="inline-list">
 					<li><a href="<?php $plxShow->urlRewrite('feed.php?rss') ?>" title="<?php $plxShow->lang('ARTICLES_RSS_FEEDS'); ?>"><?php $plxShow->lang('ARTICLES'); ?></a></li>
